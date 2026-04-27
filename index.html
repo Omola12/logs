@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogsMarket | Social Media Growth</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #f5f7fb;
+            color: #1e293b;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #475569;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #2563eb;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 10px 24px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: #2563eb;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1.5px solid #2563eb;
+            color: #2563eb;
+        }
+
+        .btn-outline:hover {
+            background: #2563eb;
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(135deg, #eef2ff 0%, #ffffff 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #475569;
+            max-width: 600px;
+            margin: 0 auto 32px;
+        }
+
+        /* Services Grid */
+        .services {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -12px rgba(0,0,0,0.1);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2563eb;
+            margin: 16px 0;
+        }
+
+        /* Order Form */
+        .order-section {
+            background: white;
+            padding: 60px 0;
+        }
+
+        .form-card {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #f8fafc;
+            padding: 32px;
+            border-radius: 24px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            font-family: inherit;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #25D366;
+            color: white;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+            text-decoration: none;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .header-flex {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="logo">📊 LogsMarket</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#services">Services</a>
+            <a href="#order">Order</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Grow Your Social Media<br>🚀 The Smart Way</h1>
+        <p>Real followers, real engagement. Facebook • Instagram • Twitter • TikTok</p>
+        <a href="#order" class="btn btn-primary">Get Started →</a>
+    </div>
+</section>
+
+<section id="services" class="services">
+    <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-icon">📘</div>
+                <h3>Facebook Growth</h3>
+                <p>Page likes, followers & post engagement</p>
+                <div class="price">₦15,000+</div>
+                <a href="#order" class="btn btn-outline">Order Now</a>
+            </div>
+            <div class="card">
+                <div class="card-icon">📷</div>
+                <h3>Instagram Boost</h3>
+                <p>Followers, likes, views & story views</p>
+                <div class="price">₦12,000+</div>
+                <a href="#order" class="btn btn-outline">Order Now</a>
+            </div>
+            <div class="card">
+                <div class="card-icon">🐦</div>
+                <h3>Twitter/X Pack</h3>
+                <p>Followers, retweets & impression boost</p>
+                <div class="price">₦10,000+</div>
+                <a href="#order" class="btn btn-outline">Order Now</a>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎵</div>
+                <h3>TikTok Viral</h3>
+                <p>Followers, likes & shares</p>
+                <div class="price">₦20,000+</div>
+                <a href="#order" class="btn btn-outline">Order Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="order" class="order-section">
+    <div class="container">
+        <h2 class="section-title">Place Your Order</h2>
+        <div class="form-card">
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="e.g., John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Email or WhatsApp</label>
+                    <input type="text" placeholder="email@example.com or 08012345678" required>
+                </div>
+                <div class="form-group">
+                    <label>Select Service</label>
+                    <select>
+                        <option>Facebook Growth</option>
+                        <option>Instagram Boost</option>
+                        <option>Twitter Pack</option>
+                        <option>TikTok Viral</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Target Username/Page Link</label>
+                    <input type="text" placeholder="Instagram: @yourhandle">
+                </div>
+                <div class="form-group">
+                    <label>Additional Notes</label>
+                    <textarea rows="3" placeholder="Any special request..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%">Submit Order →</button>
+            </form>
+            <p style="text-align:center; margin-top:20px; font-size:0.85rem;">We'll contact you within 2 hours with payment details</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2025 LogsMarket — Social Media Growth Experts</p>
+        <p style="margin-top: 12px;">📧 logsmarket@example.com | 📞 +234 801 234 5678</p>
+    </div>
+</footer>
+
+<a href="https://wa.me/2348012345678" class="whatsapp-btn" target="_blank">💬</a>
+
+</body>
+</html>
